@@ -6,3 +6,5 @@ resources/
 script/translate_state.json
 script/*.log
 script/__pycache__/
+
+*.bak_*
