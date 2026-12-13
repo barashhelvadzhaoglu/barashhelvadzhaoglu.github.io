@@ -1,5 +1,6 @@
 ---
-title: "F5 GTM & GSLB Deep Dive: Global Traffic Management and DNS Failover"
+lastmod: 2026-12-13
+title: "F5 GTM vs LTM vs GSLB: Differences, BIG-IP DNS and DNS Failover"
 seoTitle: "F5 GTM vs GSLB vs LTM Explained: BIG-IP DNS Global Traffic Management"
 description: "GTM vs GSLB vs LTM explained: what F5 GTM (now BIG-IP DNS) does, how GSLB works with Wide IPs, iQuery and topology routing, and how to design multi-data-center DNS failover."
 date: 2026-04-15

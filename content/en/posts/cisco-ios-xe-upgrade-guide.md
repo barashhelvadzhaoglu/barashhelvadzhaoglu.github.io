@@ -1,5 +1,6 @@
 ---
-title: "Cisco IOS and IOS-XE Upgrade Guide: Catalyst Switches and ISR Routers"
+lastmod: 2026-12-13
+title: "Cisco IOS-XE Upgrade Guide: Install vs Bundle Mode & Rollback"
 description: "Step-by-step Cisco IOS and IOS-XE software upgrade for Catalyst switches (2960, 3560, 3850, 9200, 9300, 9500) and routers (ISR 4000, ISR 1100, Catalyst 8000) — flash checks, ROMMON, install mode, bundle mode, MD5 and rollback."
 date: 2026-10-22
 draft: false

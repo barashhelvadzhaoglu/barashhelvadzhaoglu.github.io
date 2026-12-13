@@ -1,5 +1,6 @@
 ---
-title: "Cisco Nexus NX-OS Upgrade Path & Matrix: Step-by-Step Guide"
+lastmod: 2026-12-13
+title: "Cisco Nexus NX-OS Upgrade Path & Matrix (2026): Step-by-Step Guide"
 seoTitle: "Cisco Nexus NX-OS Upgrade Path & Matrix: Step-by-Step Upgrade Guide"
 description: "Find your NX-OS upgrade path with the Nexus Upgrade Matrix, then upgrade Nexus 9000/3000/7000 safely: pre-checks, install all, ISSU and rollback."
 date: 2025-12-30

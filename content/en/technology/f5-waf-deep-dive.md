@@ -1,5 +1,6 @@
 ---
-title: "F5 WAF Deep Dive: Application Security with ASM and Advanced WAF"
+lastmod: 2026-12-13
+title: "F5 Advanced WAF vs ASM: OWASP, Bot Defense & Rollout"
 seoTitle: "F5 ASM vs Advanced WAF: F5 WAF Deep Dive (OWASP Top 10, Bot Defense)"
 description: "F5 ASM vs Advanced WAF compared: signature and behavioral protection, OWASP Top 10 coverage, bot defense, credential stuffing protection and a phased transparent-to-blocking rollout."
 date: 2026-04-22

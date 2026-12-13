@@ -1,5 +1,6 @@
 ---
-title: "F5 LTM Deep Dive: Virtual Servers, iRules, SSL Offloading & HA"
+lastmod: 2026-12-13
+title: "Is F5 a Load Balancer or Firewall? F5 LTM Explained"
 description: "F5 BIG-IP LTM deep dive — full-proxy architecture, virtual servers, iRules, SSL offloading, and a zero-downtime migration walkthrough."
 date: 2026-04-08
 draft: false

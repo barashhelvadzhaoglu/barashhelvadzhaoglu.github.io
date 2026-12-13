@@ -1,5 +1,6 @@
 ---
-title: "Cisco ISE: Architecture, Licensing, and When to Use It"
+lastmod: 2026-12-13
+title: "Cisco ISE Licensing: Essentials, Advantage, Premier, Device Admin"
 seoTitle: "Cisco ISE Licensing & Architecture: Essentials, Advantage, Premier, Device Admin"
 description: "Cisco ISE licensing explained (Essentials, Advantage, Premier and the separate Device Admin / TACACS+ license) plus node roles, deployment models, pxGrid and when ISE beats NPS or ClearPass."
 date: 2026-04-20
